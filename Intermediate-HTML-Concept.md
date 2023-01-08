@@ -35,3 +35,21 @@
 - `<main>` - dominant content of `body` of doc
 - `<nav>` - section whose purpose is to provide nav links
 - `<section>` - generic standalone section of doc
+
+#### Text Content
+
+- Organize blocks of content placed in `<body>`
+- `<blockquote>` = encloses text in an extended quotation
+- `<dd>` = description for `<dt>`
+- `<div>` = generic container for flow content
+- `<dl>` = description list
+- `<dt>` = term in a description `<dl>` element
+- `<figcaption>` = caption or legend for a `<figure>`
+- `<figure>` = self-contained content with optional caption
+- `<hr>` = thematic break between paragraph-level elements
+- `<li>` = item in a list
+- `<menu>` = semantic alternative to `<ul>`
+- `<ol>` = ordered list
+- `<p>` = paragraph
+- `<pre>` = preformatted (monospaced) text
+- `<ul>` = unordered list
