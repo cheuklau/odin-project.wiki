@@ -24,3 +24,14 @@
 - `<body>` = content of HTML doc
 
 #### Content Sectioning
+
+- Allows you to organize content into logical pieces
+- `<address>` - enclosed HTML provides contact info
+- `<article>` - self-contained composition in a doc e.g., forum post, magazine article, etc
+- `<aside>` - portion of doc indirectly related to main content
+- `<footers>` - contains info about author, copyright, etc
+- `<header>` - intro content e.g., logo, search form, etc
+- `<h1>` to `<h6>` - levels of section headings
+- `<main>` - dominant content of `body` of doc
+- `<nav>` - section whose purpose is to provide nav links
+- `<section>` - generic standalone section of doc
