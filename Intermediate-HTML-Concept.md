@@ -53,3 +53,35 @@
 - `<p>` = paragraph
 - `<pre>` = preformatted (monospaced) text
 - `<ul>` = unordered list
+
+#### Inline Text Semantics
+
+- `<a>` = HTML element (anchor) with its `<href>` attribute creates a hyperlink to web pages, files, etc
+- `<abbr>` = abbreviation or acroynm
+- `<b>` = bold 
+- `<bdi>` = treat text in isolation from surrounding text
+- `<bdo>` = overrides current directionality of text
+- `<br>` = line break
+- `<cite>` = reference to a cited creative work
+- `<code>` = short fragment of computer code
+- `<data>` = links content with a machine-readable translation
+- `<dfn>` = context of a definition phrase or sentence
+- `<em>` = emphasis
+- `<i>` = italics
+- `<kbd>` = span of inline text denoting user input
+- `<mark>` = text marked or highlighted for reference
+- `<q>` = short inline quotation
+- `<rp>` = fallback parentheses for browsers that do not support `<ruby>`
+- `<rt>` = Ruby text component of `<ruby>`
+- `<ruby>` = annotations adjacent to base text for pronunciation of East Asian characters
+- `<s>` = strikethrough
+- `<samp>` = sample (or quoted) output typically monospaced
+- `<small>` = small print e.g., copyright text
+- `<span>` = generic inline container 
+- `<strong>` = strong importance, typically rendered as bold
+- `<sub>` = subscript
+- `<sup>` = superscript
+- `<time>` = represents specific period in time
+- `<u>` = underline
+- `<var>` = name of a variable in math or code context
+- `<wbr>` = word break 
