@@ -1,5 +1,3 @@
-# Intermediate HTML Concept
-
 ## Introduction
 
 ### HTML Elements Reference 
