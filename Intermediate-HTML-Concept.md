@@ -84,4 +84,22 @@
 - `<time>` = represents specific period in time
 - `<u>` = underline
 - `<var>` = name of a variable in math or code context
-- `<wbr>` = word break 
+- `<wbr>` = word break
+
+#### Image and Multimedia
+
+- `<area>` = area inside image map with clickable areas
+- `<audio>` = embed sound content
+- `<img>` = embed an image
+- `<map>` = used with `<area>` to define image map
+- `<track>` = child of media elements 
+- `<video>` = embed a media player supporting video playback
+
+#### Embedded Content
+
+- `<embed>` = embeds external content
+- `<iframe>` = nested browsing context
+- `<object>` = external resource
+- `<picture>` = zero or more `<source>` elements and one `<img>` to offer alternatives of an image
+- `<portal>` = embeds another HTML page into current one
+- `<source>` = multiple media resources
