@@ -550,3 +550,7 @@ h1 + p { font-style: italic; }
 ```
 h1 ~ p { font-style: italic; }
 ```
+
+### Emmet
+
+- VS Code plugin that helps you write HTML/CSS more efficiently
