@@ -151,3 +151,174 @@
 - `<textarea>` = multiline plain-text editing control for users to enter a sizeable amount of free-form text
 
 #### Interactive Elements
+
+- `<details>` = disclosure widget in which information is visible only when the widget is toggled to an open state
+- `<dialog>` = dialog box or other interactive component
+- `<summary>` = specifies a summary for `details`
+
+#### Web Components
+
+- `<slot>` = placeholder inside web component that you can fill with your own markup
+- `<template>` = holds HTML that is not to be rendered immediately when a page is loaded
+
+### CSS Cheat Sheet
+
+- [Source](https://websitesetup.org/wp-content/uploads/2019/11/wsu-css-cheat-sheet-gdocs.pdf)
+
+#### Backgrounds
+
+- `background`
+- `background-image`
+- `background-position`
+- `background-size`
+- `background-repeat`
+- `background-attachment`
+- `background-origin`
+- `background-clip`
+- `background-color`
+
+#### Border
+
+- `border`
+- `border-width`
+- `border-style`
+- `border-color`
+- `border-bottom`
+- `border-left`
+- `border-left-style`
+- `border-right-color`
+- `border-right-width`
+- `border-top-width`
+- `border-break`
+- `border-bottom-color`
+- `border-bottom-style`
+- `border-left-color`
+- `border-left-width`
+- `border-right-style`
+- `border-top`
+- `border-top-color`
+- `border-top-style`
+- `box-shadow`
+- `border-collapse`
+- `border-image`
+- `border-right`
+- `border-radius`
+- `border-top-right-radius`
+- `border-bottom-right-radius`
+- `border-bottom-left-radius`
+
+#### Box Model
+
+- float
+- height
+- max-height
+- max-width
+- min-height
+- width
+- margin
+- margin-bottom
+- margin-left
+- margin-right
+- margin-top
+- padding
+- padding-bottom
+- padding-left
+- padding-right
+- padding-top
+- display
+- overflow
+- overflow-style
+- overflow-x
+- visibility
+- clear
+
+#### Font
+
+- font
+- font-size-adjust
+- font-family
+- font-style
+- font-variant
+- font-size
+- font-weight
+
+#### Text
+
+- direction
+- hanging-punctuation
+- letter-spacing
+- text-outline
+- unicode-bidi
+- white-space
+- white-space-collapse
+- punctuation-trim
+- text-align
+- text-align-last
+- text-decoration
+- text-shadow
+- word-break
+- word-wrap
+- text-emphasis
+- text-indent
+- text-justify
+- text-transform
+- text-wrap
+- word-spacing
+
+#### Column
+
+- column-count
+- column-fill
+- column-gap
+- column-rule
+- column-rule-style
+- columns
+- column-rule-width
+- column-span
+- column-width
+
+#### Colors
+
+- color
+- opacity
+
+#### Table
+
+- border-collapse
+- empty-cells
+- border-spacing
+- table-layout
+- caption-style
+
+#### Speech
+
+- cue
+- cue-before
+- mark
+- mark-before
+- mark-after
+- voice-pitch-range
+- voice-stress
+- voice-volume
+- cue-after
+- pause
+- pause-before
+- phonemes
+- voice-duration
+- voice-family
+- voice-rate
+- voice-pitch
+- caption-side
+- rest
+- rest-before
+- rest-after
+- speak
+
+#### List and Markers
+
+- list-style
+- list-style-image
+- list-style-type
+- marker-offset
+
+#### Animations
