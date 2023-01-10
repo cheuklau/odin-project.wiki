@@ -324,98 +324,132 @@
 #### Animations
 
 - `animations`
-- animation-name
-- animation-duration
-- animation-timing-function
-- animation-delay
-- animation-iteration-count
-- animation-direction
-- animation-play-state
-- rotation
+- `animation-name`
+- `animation-duration`
+- `animation-timing-function`
+- `animation-delay`
+- `animation-iteration-count`
+- `animation-direction`
+- `animation-play-state`
+- `rotation`
 
 #### Transitions
 
-- transitions
-- transitions-delay
-- transitions-duration
-- transitions-property
-- transition-timing-function
+- `transitions`
+- `transitions-delay`
+- `transitions-duration`
+- `transitions-property`
+- `transition-timing-function`
 
 #### UI
 
-- appearance
-- cursor
-- icon
-- nav-index
-- nav-up
-- nav-right
-- nav-down
-- nav-left
-- resize
+- `appearance`
+- `cursor`
+- `icon`
+- `nav-index`
+- `nav-up`
+- `nav-right`
+- `nav-down`
+- `nav-left`
+- `resize`
 
 #### Outline
 
-- outline
-- outline-offset
-- outline-style
-- outline-width
+- `outline`
+- `outline-offset`
+- `outline-style`
+- `outline-width`
 
 #### 2D/3D Transform
 
-- backface-visibility
-- perspective
-- perspective-origin
-- transform
-- transform-origin
-- transform-style
+- `backface-visibility`
+- `perspective`
+- `perspective-origin`
+- `transform`
+- `transform-origin`
+- `transform-style`
 
 #### Generated Content
 
-- bookmark-label
-- bookmark-level
-- bookmark-target
-- border-length
-- content
-- counter-reset
-- crop
-- display
-- float-offset
-- hyphenate-after
-- counter-increment
-- hyphenate-lines
-- hyphenate-resource
-- hyphens
-- image-resolution
-- hyphenate-before
-- hyphenate-character
-- marks
-- move-to
-- page-policy
-- quotes
-- string-set
-- text-replace
+- `bookmark-label`
+- `bookmark-level`
+- `bookmark-target`
+- `border-length`
+- `content`
+- `counter-reset`
+- `crop`
+- `display`
+- `float-offset`
+- `hyphenate-after`
+- `counter-increment`
+- `hyphenate-lines`
+- `hyphenate-resource`
+- `hyphens`
+- `image-resolution`
+- `hyphenate-before`
+- `hyphenate-character`
+- `marks`
+- `move-to`
+- `page-policy`
+- `quotes`
+- `string-set`
+- `text-replace`
 
 #### Line Box
 
-- adjustment-adjust
-- alignment-baseline
-- baseline-shift
-- dominant-baseline
-- drop-initial-after-align
-- drop-initial-after-adjust
-- drop-initial-before-align
-- drop-initial-before-adjust
-- drop-initial-value
-- drop-initial-size
-- inline-box-align
-- line-height
-- line-stacking
-- line-stacking-strategy
-- line-stacking-ruby
-- line-stacking-shift
-- line-stacking
-- text-height
-- vertical-align
+- `adjustment-adjust`
+- `alignment-baseline`
+- `baseline-shift`
+- `dominant-baseline`
+- `drop-initial-after-align`
+- `drop-initial-after-adjust`
+- `drop-initial-before-align`
+- `drop-initial-before-adjust`
+- `drop-initial-value`
+- `drop-initial-size`
+- `inline-box-align`
+- `line-height`
+- `line-stacking`
+- `line-stacking-strategy`
+- `line-stacking-ruby`
+- `line-stacking-shift`
+- `line-stacking`
+- `text-height`
+- `vertical-align`
 
 #### Hyperlink
 
+- `target`
+- `target-name`
+- `target-new`
+- `target-position`
+
+#### Positioning
+
+- `bottom`
+- `right`
+- `clip`
+- `top`
+- `left`
+- `z-index`
+- `position`
+
+#### Ruby
+
+- `ruby-align`
+- `ruby-overhang`
+- `ruby-position`
+- `ruby-span`
+
+#### Paged Media
+
+- `fit`
+- `fit-position`
+- `orphans`
+- `image-orientation`
+- `page`
+- `page-break-after`
+- `page-break-before`
+- `page-break-inside`
+- `size`
+- `windows`
