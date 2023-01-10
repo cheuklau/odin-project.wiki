@@ -103,3 +103,33 @@
 - `<picture>` = zero or more `<source>` elements and one `<img>` to offer alternatives of an image
 - `<portal>` = embeds another HTML page into current one
 - `<source>` = multiple media resources
+
+#### SVG and MathML
+
+- `<svg>` = defines a new coordinate system and viewport
+- `<math>` = top-level element in MathML
+
+#### Scripting
+
+- Creates dynamic content and web applications
+- `<canvas>` = element with canvas scripting API 
+- `<noscript>` = section of HTML to be inserted if a script type on the page is unsupported
+- `<script>` = embed executable code or data
+
+#### Demarcating Edits
+
+- `<del>` = range of text that has been deleted from a document
+- `<ins>` = range of text that has been added to a document
+
+#### Table Content
+
+- `<caption>` = column within a table used for defining common semantics on all common cells
+- `<col>` = group of columns in a table
+- `<colgroup>` = tabular data
+- `<table>` = encapsulates set of table rows
+- `<td>` = cell of a table that contains data
+- `<tfoot>` = set of rows summarizing columns of the table
+- `<th>` = cell as header of a group of table cells
+- `<thead>` = head of columns
+- `<tr>` = a row of cells in a table
+
