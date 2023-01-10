@@ -133,3 +133,21 @@
 - `<thead>` = head of columns
 - `<tr>` = a row of cells in a table
 
+#### Forms
+
+- `<button>` = interactive element activate by a user with a mouse, keyboard, finger, voice command etc
+- `<datalist>` = set of `option` that represent permissible options available to choose from
+- `<fieldset>` = group several controls as well as `label`
+- `<form>` = interactive controls for submitting information
+- `<input>` = create interactive controls for web-based forms in order to accept data from a user
+- `<label>` = caption for an item in a user interface
+- `<legend>` = caption for content of `fieldset`
+- `<meter>` = scalar value within a known range of fractional value
+- `<optgroup>` = creates a grouping of options within `select`
+- `<option>` = item contained in `select`, `optgroup` or `datalist`
+- `<output>` = site or app can inject results of a calculation
+- `<progress>` = indicator showing progress of a task
+- `<select>` = control that provides a menu of options
+- `<textarea>` = multiline plain-text editing control for users to enter a sizeable amount of free-form text
+
+#### Interactive Elements
