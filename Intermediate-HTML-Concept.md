@@ -209,116 +209,116 @@
 
 #### Box Model
 
-- float
-- height
-- max-height
-- max-width
-- min-height
-- width
-- margin
-- margin-bottom
-- margin-left
-- margin-right
-- margin-top
-- padding
-- padding-bottom
-- padding-left
-- padding-right
-- padding-top
-- display
-- overflow
-- overflow-style
-- overflow-x
-- visibility
-- clear
+- `float`
+- `height`
+- `max-height`
+- `max-width`
+- `min-height`
+- `width`
+- `margin`
+- `margin-bottom`
+- `margin-left`
+- `margin-right`
+- `margin-top`
+- `padding`
+- `padding-bottom`
+- `padding-left`
+- `padding-right`
+- `padding-top`
+- `display`
+- `overflow`
+- `overflow-style`
+- `overflow-x`
+- `visibility`
+- `clear`
 
 #### Font
 
-- font
-- font-size-adjust
-- font-family
-- font-style
-- font-variant
-- font-size
-- font-weight
+- `font`
+- `font-size-adjust`
+- `font-family`
+- `font-style`
+- `font-variant`
+- `font-size`
+- `font-weight`
 
 #### Text
 
-- direction
-- hanging-punctuation
-- letter-spacing
-- text-outline
-- unicode-bidi
-- white-space
-- white-space-collapse
-- punctuation-trim
-- text-align
-- text-align-last
-- text-decoration
-- text-shadow
-- word-break
-- word-wrap
-- text-emphasis
-- text-indent
-- text-justify
-- text-transform
-- text-wrap
-- word-spacing
+- `direction`
+- `hanging-punctuation`
+- `letter-spacing`
+- `text-outline`
+- `unicode-bidi`
+- `white-space`
+- `white-space-collapse`
+- `punctuation-trim`
+- `text-align
+- `text-align-last`
+- `text-decoration`
+- `text-shadow`
+- `word-break`
+- `word-wrap`
+- `text-emphasis`
+- `text-indent`
+- `text-justify`
+- `text-transform`
+- `text-wrap`
+- `word-spacing`
 
 #### Column
 
-- column-count
-- column-fill
-- column-gap
-- column-rule
-- column-rule-style
-- columns
-- column-rule-width
-- column-span
-- column-width
+- `column-count`
+- `column-fill`
+- `column-gap`
+- `column-rule`
+- `column-rule-style`
+- `columns`
+- `column-rule-width`
+- `column-span`
+- `column-width`
 
 #### Colors
 
-- color
-- opacity
+- `color`
+- `opacity`
 
 #### Table
 
-- border-collapse
-- empty-cells
-- border-spacing
-- table-layout
-- caption-style
+- `border-collapse`
+- `empty-cells`
+- `border-spacing`
+- `table-layout`
+- `caption-style`
 
 #### Speech
 
-- cue
-- cue-before
-- mark
-- mark-before
-- mark-after
-- voice-pitch-range
-- voice-stress
-- voice-volume
-- cue-after
-- pause
-- pause-before
-- phonemes
-- voice-duration
-- voice-family
-- voice-rate
-- voice-pitch
-- caption-side
-- rest
-- rest-before
-- rest-after
-- speak
+- `cue`
+- `cue-before`
+- `mark`
+- `mark-before`
+- `mark-after`
+- `voice-pitch-range`
+- `voice-stress`
+- `voice-volume`
+- `cue-after`
+- `pause`
+- `pause-before`
+- `phonemes`
+- `voice-duration`
+- `voice-family`
+- `voice-rate`
+- `voice-pitch`
+- `caption-side`
+- `rest`
+- `rest-before`
+- `rest-after`
+- `speak`
 
 #### List and Markers
 
-- list-style
-- list-style-image
-- list-style-type
-- marker-offset
+- `list-style`
+- `list-style-image`
+- `list-style-type`
+- `marker-offset`
 
 #### Animations
