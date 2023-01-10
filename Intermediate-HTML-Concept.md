@@ -453,3 +453,100 @@
 - `page-break-inside`
 - `size`
 - `windows`
+
+#### Pseudo-Class Selectors
+
+- Used to add styles to selectors but only when those selectors meet certain conditions
+- `:active` = an activated element
+- `:focus` = an element while element has focus
+- `:hover` = an element when moused over
+
+#### Pseudo-Element
+
+- `::first-letter` = adds special style to first letter of text
+- `::first-line` = adds special style to first line of text
+- `::before` = inserts content before content of element
+- `::after` = inserts content after content of element
+
+#### Absolute Measurement
+
+- `%` = percentage
+- `cm` = centimeter
+- `in` = inch
+- `mm` = millimeter
+- `pc` = pica (1p = 12 points)
+- `pt` = point (1pt = 1/72 inches)
+- `px` = pixel (1px = 1/96 inches)
+
+#### Relative Measurement
+
+- `ch` = width of `0` glyph found in the font for font size used to render
+- `em` = 1em = current font size of current element
+- `ex` = `x-height of element's font`
+- `gd` = grid defined by `layout-grid`
+- `rem` = font size of root element
+- `vh` = viewport height
+- `vw` = viewport width
+- `vm` = minimum of viewport height and width
+
+#### Angles
+
+- `deg` = degrees
+- `grad` = grads
+- `rad` = radians
+- `turn` = turns
+
+#### Time
+
+- `ms` = milliseconds
+- `s` = seconds
+
+#### Frequency
+
+- `Hz` = hertz
+- `kHz` = kilohertz
+
+#### Colors
+
+- `color name` = red, blue, green, dark green
+- `rgb(x,y,z)` = red = `rgb(255,0,0)`
+- `flavor` = accent color to customize the user interface of the user agent itself
+
+#### Selector Types
+
+- Universal = any element
+```
+* { font: 10px Arial; }
+```
+- Type = any element of that type
+```
+h1 { text-decoration: underline; }
+```
+- Grouping = multiple elements of different types
+```
+h1, h2, h3 { font-family: Verdana; }
+```
+- Class = multiple elements of different types when you do not want to affect all instances of that type
+```
+.sampleClass { text-decoration: underline; }
+```
+- Id = single element type when you do not want to affect all instances of that type
+```
+#sampleID { text-decoration: underline; }
+```
+- Descendent = element that is below another element
+```
+#gallery h1 { text-decoration: underline; }
+```
+- Child = element directly below another element
+```
+#title > p { font-weight: bold; }
+```
+- Adjacent sibling = elements that share same parent and elements in the same immediate sequence
+```
+h1 + p { font-style: italic; }
+```
+- General sibling = elements that share the same parent and elements in the same sequence 
+```
+h1 ~ p { font-style: italic; }
+```
