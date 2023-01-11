@@ -554,3 +554,22 @@ h1 ~ p { font-style: italic; }
 ### Emmet
 
 - VS Code plugin that helps you write HTML/CSS more efficiently
+
+### SVG
+
+- SVGs are a scalable image format
+- Used for icons, graphs, large images, patterned backgrounds
+- Scalable Vector Graphics defined by math rather than grid of pixels
+- Formulas for different shapes and lines
+- Defined using XML and can be directly inserted into HTML
+- SVGs are great for simple images but cannot be used to render complex images as every detail needs to be in XML
+- Not want to create from scratch but download from an image editor that can create them e.g., Adobe Illustrator
+- Important SVG properties
+  1. `xmlns` = XML namespace specifies what dialect of XML we are using
+  2. `viewbox` = bounds of SVG
+  3. `class`, `id` = allows you to easily target an element via CSS or Javascript
+  4. `circle`, `rect`, `path`, `text` = defined by SVG namespace and are the basic building blocks
+  5. `fill`, `stroke` = SVG attributes that can be changed in CSS
+- Two ways to place SVGs
+  1. Linking SVGs work the same way as linking any other image e.g., `<img>` or with CSS e.g., `background-image: url(./my-image.svg)`
+  2. Inline SVGs by pasting contents directly into HTML. This allows you to alter image dynamically with CSS or Javascript
