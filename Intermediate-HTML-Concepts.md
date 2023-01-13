@@ -472,7 +472,7 @@
 
 - `%` = percentage
 - `cm` = centimeter
-- `in` = inch
+- `in` = inc
 - `mm` = millimeter
 - `pc` = pica (1p = 12 points)
 - `pt` = point (1pt = 1/72 inches)
@@ -573,3 +573,8 @@ h1 ~ p { font-style: italic; }
 - Two ways to place SVGs
   1. Linking SVGs work the same way as linking any other image e.g., `<img>` or with CSS e.g., `background-image: url(./my-image.svg)`
   2. Inline SVGs by pasting contents directly into HTML. This allows you to alter image dynamically with CSS or Javascript
+
+
+#### Tables
+
+- 
