@@ -575,6 +575,8 @@ h1 ~ p { font-style: italic; }
   2. Inline SVGs by pasting contents directly into HTML. This allows you to alter image dynamically with CSS or Javascript
 
 
-#### Tables
+#### HTML Table Basics
 
+- [Source](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Basics)
+- Do not use tables for webpage layout
 - 
