@@ -579,4 +579,7 @@ h1 ~ p { font-style: italic; }
 
 - [Source](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Basics)
 - Do not use tables for webpage layout
-- 
+- Went through walkthrough of creating basic tables
+
+#### HTML Table Advanced
+- [Source](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Advanced)
