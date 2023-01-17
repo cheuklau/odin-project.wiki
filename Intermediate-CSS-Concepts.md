@@ -66,3 +66,46 @@
   - Set `min-height: 100vh` on body for footer to stay in place
 - Fluid aspect ratios
   - Constrain height-to-width ratio of an element e.g., for embedded content like videos
+
+## More Text Styles
+
+- If you use `font-family` to change to a font like `impact` and those are not on user's browser then a fallback will be displayed
+- Common to see long stacks of fonts listed on projects
+```html
+body {
+  font-family: system-ui, Roboto, Helvetica;
+}
+```
+- Get fonts not installed on a user's computer from an online font library e.g., Google Fonts
+- Copy snippet from those libraries and import
+```html
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+```
+- Alternatively at the top of CSS file
+```html
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+```
+- Can also download fonts from the web and define a custom font using `@font-face` rule
+```html
+@font-face {
+  font-family: my-cool-font;
+  src: url(../fonts/the-font-file.woff);
+}
+
+h1 {
+  font-family: my-cool-font, sans-serif;
+}
+```
+- Use `letter-spacing` to adjust space between letters in a word
+- Use `line-height` to adjust space between lines in wrapped text.
+- Use `text-shadow` to add shadow around text in selected element
+- Use `text-overflow` to truncate overflowing text with an ellipsis
+```html
+.overflowing {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+```
